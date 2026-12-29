@@ -1,0 +1,1 @@
+home2 = "this is the text for the home page"
